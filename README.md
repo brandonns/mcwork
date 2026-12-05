@@ -38,3 +38,14 @@ You need to be on the whitelist. Send your Minecraft username to the server owne
 - **"Mod mismatch" or missing mods:** close the game and launch again so the updater runs.
 - **Cannot connect / "Unknown host":** make sure Tailscale is running and shows lilith as connected.
   `mc.barndoors.cc` points at lilith's Tailscale address, so it does not work with Tailscale off.
+
+## The ready-made Prism instance
+
+`instance/` is a Prism Launcher instance with NeoForge, the packwiz pre-launch command, 6 GB of memory and the server already in the multiplayer list. To make the release zip:
+
+```sh
+curl -sL -o instance/minecraft/packwiz-installer-bootstrap.jar https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
+(cd instance && zip -qr ../mcwork-instance.zip instance.cfg mmc-pack.json minecraft)
+```
+
+Players import it in Prism with Add Instance, Import, and the zip's URL.

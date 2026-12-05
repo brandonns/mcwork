@@ -1,0 +1,7 @@
+{
+    "components": [
+        { "cachedName": "Minecraft", "important": true, "uid": "net.minecraft", "version": "1.21.1" },
+        { "cachedName": "NeoForge", "uid": "net.neoforged", "version": "21.1.266" }
+    ],
+    "formatVersion": 1
+}
