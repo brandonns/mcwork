@@ -7,10 +7,11 @@ updates itself every time you launch.
 ## Joining the server
 
 ### 1. Get on the network
-You will receive a Tailscale share invite by email.
+Once your request to join is approved, the page where you asked shows your Tailscale invite
+and you are added to the whitelist.
 
 1. Install [Tailscale](https://tailscale.com/download) and sign in (a free personal account is fine).
-2. Accept the invite. A machine named **lilith** appears in your Tailscale app.
+2. Open the invite and accept it. A machine named **lilith** appears in your Tailscale app.
 
 The server address is **`mc.barndoors.cc`**. It only connects while Tailscale is running.
 
@@ -30,7 +31,7 @@ The server address is **`mc.barndoors.cc`**. It only connects while Tailscale is
 
 ### 3. Connect
 **Multiplayer** → **Add Server** → Server Address: **`mc.barndoors.cc`** (no port needed).
-You need to be on the whitelist. Send your Minecraft username to the server owner.
+You need to be on the whitelist, which happens within a minute or two of your request being approved.
 
 **Web map:** [http://mc.barndoors.cc:8100](http://mc.barndoors.cc:8100) (while Tailscale is connected).
 
